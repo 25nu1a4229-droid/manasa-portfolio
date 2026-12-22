@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="The portfolio of K. Manasa Pavani, a Computer Science Engineering student.">
+    <meta name="theme-color" content="#f7f8f5">
+    <title>K. Manasa Pavani | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <nav class="nav container" aria-label="Main navigation">
+            <a class="brand" href="#home" aria-label="K. Manasa Pavani home">KMP<span>.</span></a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+                <span></span><span></span>
+            </button>
+            <div class="nav-links" id="nav-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+                <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Toggle color theme">
+                    <span class="theme-icon" aria-hidden="true">◐</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="hero section container" id="home">
+            <div class="hero-copy reveal">
+                <p class="eyebrow"><span class="status-dot"></span> Computer Science Engineering student</p>
+                <h1>Hello, I’m<br><span>K. Manasa Pavani.</span></h1>
+                <p class="hero-intro">Curious about code, creative on the web, and always learning what’s next.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">View My Work <span aria-hidden="true">↗</span></a>
+                    <a class="text-link" href="#contact">Get in touch <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="hero-meta">
+                    <span>Based at NSRIT</span><span class="meta-line"></span><span>Learning by building</span>
+                </div>
+            </div>
+            <div class="hero-art reveal" aria-label="Abstract profile illustration">
+                <div class="art-orbit orbit-one"></div>
+                <div class="art-orbit orbit-two"></div>
+                <div class="art-spark spark-one">✳</div>
+                <div class="art-spark spark-two">＋</div>
+                <img src="images/pavani.jpeg" alt="K. Manasa Pavani">
+                <div class="art-caption"><span>01 /</span> A little bit of creativity<br>in every line of code.</div>
+            </div>
+        </section>
+
+        <section class="section section-tint" id="about">
+            <div class="container about-grid">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">A little about me</p>
+                    <h2>Building a future,<br>one project at a time.</h2>
+                </div>
+                <div class="about-copy reveal">
+                    <p>I am a computer science engineering student at NSRIT with an interest in programming, web development and artificial intelligence. I enjoy learning new technologies and developing creative projects to solve real-world problems.</p>
+                    <p class="about-note"><span class="note-mark">✳</span> Always open to learning, experimenting, and making something useful.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container" id="skills">
+            <div class="section-heading section-heading-row reveal">
+                <div><p class="eyebrow">Tools in my toolkit</p><h2>Skills &amp; technologies</h2></div>
+                <p class="section-aside">The languages and tools I’m learning and building with.</p>
+            </div>
+            <div class="skills-grid">
+                <article class="skill-card reveal"><span class="skill-number">01</span><span class="skill-icon">Py</span><h3>Python</h3><p>Programming language</p></article>
+                <article class="skill-card reveal"><span class="skill-number">02</span><span class="skill-icon">Jv</span><h3>Java</h3><p>Programming language</p></article>
+                <article class="skill-card reveal"><span class="skill-number">03</span><span class="skill-icon">&lt;/&gt;</span><h3>HTML &amp; CSS</h3><p>Web foundations</p></article>
+                <article class="skill-card reveal"><span class="skill-number">04</span><span class="skill-icon">JS</span><h3>JavaScript</h3><p>Web interactivity</p></article>
+                <article class="skill-card reveal"><span class="skill-number">05</span><span class="skill-icon">Fl</span><h3>Flask</h3><p>Web framework</p></article>
+                <article class="skill-card reveal"><span class="skill-number">06</span><span class="skill-icon">C</span><h3>C</h3><p>Programming language</p></article>
+            </div>
+        </section>
+
+        <section class="section section-tint" id="projects">
+            <div class="container">
+                <div class="section-heading section-heading-row reveal">
+                    <div><p class="eyebrow">Selected work</p><h2>Projects I’ve explored</h2></div>
+                    <p class="section-aside">A few ideas turned into hands-on projects.</p>
+                </div>
+                <div class="projects-grid">
+                    <article class="project-card reveal">
+                        <div class="project-visual visual-lilac"><span class="project-index">PROJECT / 01</span><span class="project-symbol" aria-hidden="true">✳</span><span class="visual-label">Plan · Connect · Celebrate</span></div>
+                        <div class="project-content"><p class="project-type">Web application</p><h3>Event Management</h3><p>A project focused on organizing and managing events.</p><div class="project-links"><a href="#projects" data-placeholder-link>GitHub <span>↗</span></a><a href="#projects" data-placeholder-link>Live demo <span>↗</span></a></div></div>
+                    </article>
+                    <article class="project-card reveal">
+                        <div class="project-visual visual-green"><span class="project-index">PROJECT / 02</span><span class="project-symbol" aria-hidden="true">⌕</span><span class="visual-label">Inspect · Identify · Protect</span></div>
+                        <div class="project-content"><p class="project-type">Detection tool</p><h3>URL Detection</h3><p>A project exploring ways to detect and identify URLs.</p><div class="project-links"><a href="#projects" data-placeholder-link>GitHub <span>↗</span></a><a href="#projects" data-placeholder-link>Live demo <span>↗</span></a></div></div>
+                    </article>
+                    <article class="project-card reveal">
+                        <div class="project-visual visual-peach"><span class="project-index">PROJECT / 03</span><span class="project-symbol" aria-hidden="true">✓</span><span class="visual-label">Share · Choose · Count</span></div>
+                        <div class="project-content"><p class="project-type">Web application</p><h3>Online Voting &amp; Polling</h3><p>A project for creating and participating in online polls.</p><div class="project-links"><a href="#projects" data-placeholder-link>GitHub <span>↗</span></a><a href="#projects" data-placeholder-link>Live demo <span>↗</span></a></div></div>
+                    </article>
+                </div>
+                <p class="placeholder-note" id="link-message" role="status" aria-live="polite"></p>
+            </div>
+        </section>
+
+        <section class="section container" id="education">
+            <div class="section-heading reveal"><p class="eyebrow">Learning &amp; growing</p><h2>Education</h2></div>
+            <article class="education-card reveal">
+                <div class="education-date"><span>2025</span><span class="date-dash">—</span><span>2029</span></div>
+                <div class="education-details"><p class="project-type">Bachelor of Technology (B.Tech)</p><h3>Computer Science and Engineering</h3><p>Branch: CSM</p><p>NSRIT, Sontyam</p></div>
+                <span class="education-mark" aria-hidden="true">✳</span>
+            </article>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <div class="container contact-grid reveal">
+                <div><p class="eyebrow">Have a project in mind?</p><h2>Let’s make<br>something useful.</h2></div>
+                <div class="contact-copy"><p>I’d love to connect, learn, and hear about what you’re working on.</p><a class="contact-email" href="mailto:kmanasapavami@gmail.com">kmanasapavami@gmail.com <span aria-hidden="true">↗</span></a><p class="contact-note">Add other contact or social links here when you’re ready.</p></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner"><a class="brand" href="#home">KMP<span>.</span></a><p>Designed &amp; built with curiosity.</p><a class="back-top" href="#home">Back to top ↑</a></div>
+    </footer>
+</body>
+</html>
